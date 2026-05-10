@@ -13,8 +13,17 @@ authors = [{ name = "DataPrivacy360" }]
 dependencies = [
     "click>=8.1,<9.0",
     "httpx>=0.27,<0.28",
+    "openpyxl>=3.1,<4.0",
     "psycopg[binary]>=3.2,<4.0",
     "pymysql>=1.1,<2.0",
+]
+
+[project.optional-dependencies]
+mssql = ["pymssql>=2.3,<3.0"]
+mongo = ["pymongo>=4.6,<5.0"]
+all = [
+    "pymssql>=2.3,<3.0",
+    "pymongo>=4.6,<5.0",
 ]
 
 [project.scripts]

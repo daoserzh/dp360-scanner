@@ -6,9 +6,12 @@ from urllib.parse import urlparse
 
 from dp360_scanner.scanners.base import BaseScanner
 from dp360_scanner.scanners.csv_folder import CsvFolderScanner
+from dp360_scanner.scanners.mongo import MongoScanner
+from dp360_scanner.scanners.mssql import MssqlScanner
 from dp360_scanner.scanners.mysql import MysqlScanner
 from dp360_scanner.scanners.postgres import PostgresScanner
 from dp360_scanner.scanners.sqlite import SqliteScanner
+from dp360_scanner.scanners.xlsx_folder import XlsxFolderScanner
 
 
 SCANNERS = {
@@ -17,6 +20,10 @@ SCANNERS = {
     "mysql": MysqlScanner,
     "sqlite": SqliteScanner,
     "file": CsvFolderScanner,
+    "xlsx": XlsxFolderScanner,
+    "mssql": MssqlScanner,
+    "mongodb": MongoScanner,
+    "mongo": MongoScanner,
 }
 
 
